@@ -1,5 +1,9 @@
 # Failide lisamine serverisse:
 
+## ESIMENE MOODUS:
+Kloonid git repo https://github.com/reimovellemaa/Swedbank.git oma editori
+
+## TEINE MOODUS:
 1. Lood arvutis kausta, kus swedbank.sidron.ee sisu hakkad hoidma. (ntks "Swedbank")
 2. Lähed sinna kausta, mis sa just lõid, paremklikk-> GIT Bash here
 3. Teed selle oma local repoks `git init`
