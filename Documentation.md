@@ -10,26 +10,26 @@ Andmebaas - Erki Sidron
 API - Thomas Toodo
 
 
--Kanban töölaud ja ülesannete jagamine: Taiga.io
+### -Kanban töölaud ja ülesannete jagamine: Taiga.io
 
--Meeskonna vaheline vestlus: Fleep.io
+### -Meeskonna vaheline vestlus: Fleep.io
 
--Andmebaas PostgreSQL peal
+### -Andmebaas PostgreSQL peal
 PostgreSQL starterpack:
 https://www.postgresql.org/docs/9.5/static/index.html
 https://www.postgresql.org/docs/9.5/static/tutorial.html
 
--Näidisandmed (80 000+ rida)swedbanki poolt saadetud kujul:
-INSERT INTO MESA.PL_MEASURE_FACT_PRT(Query_Id,Run_Id,Fact_Row_No,Fact_Col_No,Measure_Fact_Date,Run_Country_ShortName,Measure_Group_ID,
-'Measure_Param_Id,Measure_Text,Measure_Numeric,Measure_Amt,Measure_Cnt,Measure_Date,Measure_Data_Type_Code,Validation_Rule_Id,Measure_Type,
-Measure_Type_Name,DBObject_Object_Id,DBColumn_Object_Id,Database_Name,Object_Name,Column_Name,DBObject_Service_Shortname,Entity_Concept_ID,
-Entity_Concept_Name,Validation_Service_Shortname,Validation_ShortName,Context_Type,Context_Value,Context_Type_Desc,Context_Value_Desc,
-Context_Service_ShortName,Context_Application_Name,Country_ShortName,Run_DtTm) 
-VALUES(5509,180898,613,1,'2017-01-31','GR',32381,4482,'0',0,NULL,0,NULL,3,5510,321,'DOMAIN_TYPE_321',22057,6221808,'DBSCHEMA_16771',
-'OBJECT_22057','COLUMN_4482','SERVICE_73',5130907,'AGREEMENT METRIC','SERVICE_73','AM_GR_M',3,'66','DOMAIN_TYPE_3','DOMAIN_VALUE_66',
-'SERVICE_18','APPLICATION_42','GR','2017-02-06 08:14:25');
+### -Näidisandmed (80 000+ rida)swedbanki poolt saadetud kujul:
+`INSERT INTO MESA.PL_MEASURE_FACT_PRT(Query_Id,Run_Id,Fact_Row_No,Fact_Col_No,Measure_Fact_Date,Run_Country_ShortName,Measure_Group_ID,`
+`'Measure_Param_Id,Measure_Text,Measure_Numeric,Measure_Amt,Measure_Cnt,Measure_Date,Measure_Data_Type_Code,Validation_Rule_Id,Measure_Type,`
+`Measure_Type_Name,DBObject_Object_Id,DBColumn_Object_Id,Database_Name,Object_Name,Column_Name,DBObject_Service_Shortname,Entity_Concept_ID,`
+`Entity_Concept_Name,Validation_Service_Shortname,Validation_ShortName,Context_Type,Context_Value,Context_Type_Desc,Context_Value_Desc,`
+`Context_Service_ShortName,Context_Application_Name,Country_ShortName,Run_DtTm) `
+`VALUES(5509,180898,613,1,'2017-01-31','GR',32381,4482,'0',0,NULL,0,NULL,3,5510,321,'DOMAIN_TYPE_321',22057,6221808,'DBSCHEMA_16771',`
+`'OBJECT_22057','COLUMN_4482','SERVICE_73',5130907,'AGREEMENT METRIC','SERVICE_73','AM_GR_M',3,'66','DOMAIN_TYPE_3','DOMAIN_VALUE_66',`
+`'SERVICE_18','APPLICATION_42','GR','2017-02-06 08:14:25');`
 
--Kõik näidisandmed edukalt andmebaasis 12.03 seisuga
+### -Kõik näidisandmed edukalt andmebaasis 12.03 seisuga
 
 -Võimalikud dashboardid:
 *Tableau
