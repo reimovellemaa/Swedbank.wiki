@@ -45,13 +45,13 @@ https://www.postgresql.org/docs/9.5/static/tutorial.html
 Dashboardi live link: sidron.swedbank.ee
 
 ### -Serverina kasutusel AWS - Amazon Web Services
-Serveri peeale sai installitud Linux Ubuntu. Olemas nii DNS kui ka public IP.
+Serveri peale sai installitud Linux Ubuntu. Olemas nii DNS kui ka public IP.
 
 ### -Githubi link ehk kus kood asub:
 https://github.com/reimovellemaa/Swedbank
 
 -Iga meeskonna liige saab oma lokaalis teha muudatusi ning siis need ühisesse GITi pushida.
-Sellest omakorda toimub automaante laadimine serverisse. AWSi peal hetkel ei tööta.
+Sellest omakorda toimub automaante laadimine serverisse. (AWSi peal hetkel ei tööta)
 
 ## Loodava tarkvara nõuded Swedbanki poolt (inglise keeles):
 
