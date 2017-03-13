@@ -1,13 +1,13 @@
 # Swedbank Data Quality Visualization
 
 ### Meeskonna liikmed ja tööjaotus:
-Projektijuht - Reimo Vellemaa
-UIX - Kristina Õim
-Server/Repo - Ragnar Pääslane
-Tehnoloog/Arhitekt - Lauri Roomere
-Dokumentatsioon - Andres Heiduk
-Andmebaas - Erki Sidron
-API - Thomas Toodo
+* Projektijuht - Reimo Vellemaa
+* UIX - Kristina Õim
+* Server/Repo - Ragnar Pääslane
+* Tehnoloog/Arhitekt - Lauri Roomere
+* Dokumentatsioon - Andres Heiduk
+* Andmebaas - Erki Sidron
+* API - Thomas Toodo
 
 
 ### -Kanban töölaud ja ülesannete jagamine: Taiga.io
