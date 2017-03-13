@@ -98,8 +98,8 @@ To check the quality of data for a particular BI Service we run one or several V
 * Thresholds can be used to filter out the records where the DQ criteria are not met. 
 * A trend line or trend indication let us understand if DQ is getting worse or better, the app should have such a capability to visualize the trend for a BI service, Validation, Dimension, DQ Rule or country level. One should be able to create the trend by any aggregation/dimension chosen. It would be good to have it as a default on the Service and Validation level for each DQ dimension (completeness, conformance ...).
 * The Data Quality trend of a service should also be possible to be compared with other services by adding an extra service to the trend line graphic.  
-* In general, the Dashboard should provide different type of charts, choose most relevant or provide the capability that users can shift between options:
-### Trend over time (different periods: 1 month, 1 year, 5 year etc.; different periods in time):
+### In general, the Dashboard should provide different type of charts, choose most relevant or provide the capability that users can shift between options:
+* Trend over time (different periods: 1 month, 1 year, 5 year etc.; different periods in time):
 * Trend lines
 * Area charts
 * Bar charts
@@ -113,7 +113,7 @@ As a conclusion we can state that the application should be flexible enough for 
 Management will rather like to see high level trends based on service level, while a Data Steward wants to dig deeper and select the validations he/she is responsible for and drill down to actual Data Quality rules and start to analyse errors more in detail.
 Create an operational and strategical dashboard and in second step combine them using interactive features within the application.
 
-*Operational dashboards are used by data analysts, data stewards on daily, weekly basis.
-*Strategical dashboards are used by management to get a clear understanding what the quality of the current data is and shift (data/system) enhancement priority activities. 
+* Operational dashboards are used by data analysts, data stewards on daily, weekly basis.
+* Strategical dashboards are used by management to get a clear understanding what the quality of the current data is and shift (data/system) enhancement priority activities. 
 
 
