@@ -1,0 +1,1 @@
+### Mis on selgusetu? Mida Swedbankis küsida?
