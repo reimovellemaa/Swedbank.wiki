@@ -1,6 +1,6 @@
 # Swedbank Data Quality Visualization
 
-## Meeskonna liikmed ja tööjaotus:
+### Meeskonna liikmed ja tööjaotus:
 Projektijuht - Reimo Vellemaa
 UIX - Kristina Õim
 Server/Repo - Ragnar Pääslane
@@ -19,7 +19,7 @@ PostgreSQL starterpack:
 https://www.postgresql.org/docs/9.5/static/index.html
 https://www.postgresql.org/docs/9.5/static/tutorial.html
 
-### -Näidisandmed (80 000+ rida)swedbanki poolt saadetud kujul:
+### -Näidisandmed (80 000+ rida) Swedbanki poolt saadetud kujul:
 `INSERT INTO MESA.PL_MEASURE_FACT_PRT(Query_Id,Run_Id,Fact_Row_No,Fact_Col_No,Measure_Fact_Date,Run_Country_ShortName,Measure_Group_ID,`
 `'Measure_Param_Id,Measure_Text,Measure_Numeric,Measure_Amt,Measure_Cnt,Measure_Date,Measure_Data_Type_Code,Validation_Rule_Id,Measure_Type,`
 `Measure_Type_Name,DBObject_Object_Id,DBColumn_Object_Id,Database_Name,Object_Name,Column_Name,DBObject_Service_Shortname,Entity_Concept_ID,`
