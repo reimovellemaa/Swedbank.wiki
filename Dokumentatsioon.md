@@ -74,40 +74,40 @@ As an extra, we could aim to create a mobile version of the Data Quality dashboa
 Before going into deliverables, it is needed to explain the current setup. We use the concept of Services (see definitions) to govern our data, in other words a set of data is related to a service for which we have appointed a responsible person to monitor the quality of data. We would like to use this service concept as a way to publish DQ metrics in the report/dashboard.
 To check the quality of data for a particular BI Service we run one or several Validations. A Validation is a set of Data Quality Rules. One Validation can belong to one or several BI services, one DQ rule can belong to one or several validations. We would like to present now, on different levels, the quality of the data which we validate, using interactive visualizations.
 
-For this we want:
-*Application with a user-friendly interface
-*Application can load Data Quality Validation results (format to be decided)
-*Application needs to communicate DQ metrics (DQ validation results) based on different groupings/aggregation levels:
+### For this we want:
+* Application with a user-friendly interface
+* Application can load Data Quality Validation results (format to be decided)
+* Application needs to communicate DQ metrics (DQ validation results) based on different groupings/aggregation levels:
 	BI Service Level 
 	DQ dimension level (completeness, conformance ...) (see Dashboard_Swedbank)
 	Validation level
 	Business DQ Rule level
 	Country level (Estonia, Latvia, Lithuania or all) – filter
-*Service is the highest level for which we want to see the status of the Data Quality per DQ dimension. The overall DQ Validation of a service is made of by several Validations, which would be good if they can be selected/highlighted/... to drill down on this Validation level.
-*Also on Validation level we can have DQ metrics presented by DQ dimensions.
-*Related Validations could e.g. be presented using a heat map, indicating what their overall Data Quality Level is and will attract us to the problem areas.
-*Lowest level is the actual DQ Rules which make up the Validations; we should be able to drill down to this lowest level to actually identify which DQ rule is causing an error. 
-*On all levels business semantics should be used to create the reports otherwise the users don’t understand what they are looking at:
+* Service is the highest level for which we want to see the status of the Data Quality per DQ dimension. The overall DQ Validation of a service is made of by several Validations, which would be good if they can be selected/highlighted/... to drill down on this Validation level.
+* Also on Validation level we can have DQ metrics presented by DQ dimensions.
+* Related Validations could e.g. be presented using a heat map, indicating what their overall Data Quality Level is and will attract us to the problem areas.
+* Lowest level is the actual DQ Rules which make up the Validations; we should be able to drill down to this lowest level to actually identify which DQ rule is causing an error. 
+* On all levels business semantics should be used to create the reports otherwise the users don’t understand what they are looking at:
 	To achieve this there are business definitions available
-*On lowest level we should be presenting DQ metrics in a numerical (amounts) and percentages way. 
+* On lowest level we should be presenting DQ metrics in a numerical (amounts) and percentages way. 
 	E.g. 1000 records are validated and 100 are erroneous as they miss the data we are checking, in that case we have 90% completeness for this specific Data Quality Rule.
 	How to present is up to the designers, but the users need to be able to see total amount of validated records, total amounts of errors and corresponding percentages.
-*On lowest level and for analysis purpose we need to be able to see Object name, Column name, Validation name, DQ Rule name.
-*Application should allow us to change the period we are looking at (different time periods, in length and in time).
-*The application should also use thresholds to indicate if data is not meeting the set criteria.  Thresholds can be applicable on all levels/dimensions. It can be used while color-coding info or using other design tricks.
-*Thresholds can be used to filter out the records where the DQ criteria are not met. 
-*A trend line or trend indication let us understand if DQ is getting worse or better, the app should have such a capability to visualize the trend for a BI service, Validation, Dimension, DQ Rule or country level. One should be able to create the trend by any aggregation/dimension chosen. It would be good to have it as a default on the Service and Validation level for each DQ dimension (completeness, conformance ...).
-*The Data Quality trend of a service should also be possible to be compared with other services by adding an extra service to the trend line graphic.  
-*In general, the Dashboard should provide different type of charts, choose most relevant or provide the capability that users can shift between options:
-	#* Trend over time (different periods: 1 month, 1 year, 5 year etc.; different periods in time):
-		* Trend lines
-		* Area charts
-		* Bar charts
-	* Comparison & Ranking
-	* Correlation
-	*  Distribution
-	*  Heat maps
-	If geographical data is provided - use a map!
+* On lowest level and for analysis purpose we need to be able to see Object name, Column name, Validation name, DQ Rule name.
+* Application should allow us to change the period we are looking at (different time periods, in length and in time).
+* The application should also use thresholds to indicate if data is not meeting the set criteria.  Thresholds can be applicable on all levels/dimensions. It can be used while color-coding info or using other design tricks.
+* Thresholds can be used to filter out the records where the DQ criteria are not met. 
+* A trend line or trend indication let us understand if DQ is getting worse or better, the app should have such a capability to visualize the trend for a BI service, Validation, Dimension, DQ Rule or country level. One should be able to create the trend by any aggregation/dimension chosen. It would be good to have it as a default on the Service and Validation level for each DQ dimension (completeness, conformance ...).
+* The Data Quality trend of a service should also be possible to be compared with other services by adding an extra service to the trend line graphic.  
+* In general, the Dashboard should provide different type of charts, choose most relevant or provide the capability that users can shift between options:
+### Trend over time (different periods: 1 month, 1 year, 5 year etc.; different periods in time):
+* Trend lines
+* Area charts
+* Bar charts
+* Comparison & Ranking
+* Correlation
+* Distribution
+* Heat maps
+* If geographical data is provided - use a map!
 
 As a conclusion we can state that the application should be flexible enough for the user to bring forward any visualized DQ statistic based on his/her chosen level/dimension/grouping.
 Management will rather like to see high level trends based on service level, while a Data Steward wants to dig deeper and select the validations he/she is responsible for and drill down to actual Data Quality rules and start to analyse errors more in detail.
