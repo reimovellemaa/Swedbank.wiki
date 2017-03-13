@@ -11,8 +11,9 @@
 
 
 ### -Kanban töölaud ja ülesannete jagamine: Taiga.io
+https://tree.taiga.io/project/reimovellemaa-data-quality-visualization/kanban
 
-### -Meeskonna vaheline vestlus: Fleep.io
+### -Meeskonnavaheline vestlus: Fleep.io
 
 ### -Andmebaas PostgreSQL peal
 PostgreSQL starterpack:
@@ -98,14 +99,14 @@ For this we want:
 *A trend line or trend indication let us understand if DQ is getting worse or better, the app should have such a capability to visualize the trend for a BI service, Validation, Dimension, DQ Rule or country level. One should be able to create the trend by any aggregation/dimension chosen. It would be good to have it as a default on the Service and Validation level for each DQ dimension (completeness, conformance ...).
 *The Data Quality trend of a service should also be possible to be compared with other services by adding an extra service to the trend line graphic.  
 *In general, the Dashboard should provide different type of charts, choose most relevant or provide the capability that users can shift between options:
-	Trend over time (different periods: 1 month, 1 year, 5 year etc.; different periods in time):
-		Trend lines
-		Area charts
-		Bar charts
-	Comparison & Ranking
-	Correlation
-	Distribution
-	Heat maps
+	#* Trend over time (different periods: 1 month, 1 year, 5 year etc.; different periods in time):
+		* Trend lines
+		* Area charts
+		* Bar charts
+	* Comparison & Ranking
+	* Correlation
+	*  Distribution
+	*  Heat maps
 	If geographical data is provided - use a map!
 
 As a conclusion we can state that the application should be flexible enough for the user to bring forward any visualized DQ statistic based on his/her chosen level/dimension/grouping.
