@@ -1,5 +1,5 @@
 # Schema selgitus
-* `    Query_Id                     INT, -- identifikaatori väli, iga rida peab erineva väärtusega olema`
+*     `Query_Id                     INT, -- identifikaatori väli, iga rida peab erineva väärtusega olema`
 *     `Run_Id                       INT, -- ..`
 *     `Fact_Row_No                  INT,`
 *     `Fact_Col_No                  INT,`
