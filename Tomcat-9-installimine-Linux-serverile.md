@@ -1,4 +1,4 @@
-All commands are written in server terminal
+## NB! All commands are written in server terminal
 ## 1. Make sure Java SE 8 or newer is running on server. (Needed for Tomcat 9)
 * Write `java -version` in server terminal 
 ## 2. Download Tomcati pacakge to server
