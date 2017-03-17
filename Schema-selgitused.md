@@ -1,9 +1,9 @@
 # Schema selgitus
-## _Kui tihti välju uuendatakse?_
-## _Kui palju ridu meil vaja on?_
-## _Mis andmeid meil üldse vaja on?_
-## ..
-
+### _Kui tihti välju uuendatakse?_
+### _Kui palju ridu meil vaja on?_
+### _Mis andmeid meil üldse vaja on?_
+### ..
+## Väljade kirjeldused:
 *     `Query_Id                     INT, -- identifikaatori väli, iga rida peab erineva väärtusega olema`
 *     `Run_Id                       INT, -- ..`
 *     `Fact_Row_No                  INT,`
