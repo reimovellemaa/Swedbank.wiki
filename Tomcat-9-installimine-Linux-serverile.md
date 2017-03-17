@@ -1,13 +1,14 @@
-## 1. Make sure Java SE 8 or newer is running on server. (Needed for tomcat9)
-* Write `java -version` in server terminal (all commands are written in server terminal)
+All commands are written in server terminal
+## 1. Make sure Java SE 8 or newer is running on server. (Needed for Tomcat 9)
+* Write `java -version` in server terminal 
 ## 2. Download Tomcati pacakge to server
 * Change directory to opt `cd /opt`
 * Download package to server `wget http://www-eu.apache.org/dist/tomcat/tomcat-9/v9.0.0.M18/src/apache-tomcat-9.0.0.M18-src.tar.gz`
 * Make it to a file `tar xzf apache-tomcat-9.0.0.M18-src.tar.gz`
 * Put it into separate directory `mv apache-tomcat-9.0.0.M18-src tomcat9`
 ## 3. Configure environment variables
-* echo "export CATALINA_HOME="/opt/tomcat9"" >> /etc/environment
-* echo "export JAVA_HOME="/usr/lib/jvm/java-8-..."" >> /etc/environment
-* echo "export JRE_HOME="/usr/lib/jvm/java-8-.../jre"" >> /etc/environment
-* source ~/.bashrc
+* `echo "export CATALINA_HOME="/opt/tomcat9"" >> /etc/environment`
+* `echo "export JAVA_HOME="/usr/lib/jvm/java-8-..."" >> /etc/environment`
+* `echo "export JRE_HOME="/usr/lib/jvm/java-8-.../jre"" >> /etc/environment`
+* `source ~/.bashrc`
 
