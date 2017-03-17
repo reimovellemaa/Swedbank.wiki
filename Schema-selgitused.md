@@ -1,7 +1,7 @@
 # Schema selgitus
-## Kui tihti välju uuendatakse?
-## Kui palju ridu meil vaja on?
-## Mis andmeid meil üldse vaja on?
+## _Kui tihti välju uuendatakse?_
+## _Kui palju ridu meil vaja on?_
+## _Mis andmeid meil üldse vaja on?_
 ## ..
 
 *     `Query_Id                     INT, -- identifikaatori väli, iga rida peab erineva väärtusega olema`
