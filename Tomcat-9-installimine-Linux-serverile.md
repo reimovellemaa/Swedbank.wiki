@@ -11,7 +11,14 @@
 * `echo "export JAVA_HOME="/usr/lib/jvm/java-8-..."" >> /etc/environment`
 * `echo "export JRE_HOME="/usr/lib/jvm/java-8-.../jre"" >> /etc/environment`
 * `source ~/.bashrc`
-## 4. If needed, setup user accounts
+## 4. Running
+* `cd /opt/tomcat9/bin/`
+* `./startup.sh`
+* if _Catalina.sh not found_ `chmod +x catalina.sh`
+
+
+
+## 5. If needed, setup user accounts
 * `sudo nano $CATALINA_BASE/conf/tomcat-users.xml`
 
 * and add the following lines between the <tomcat-users> and </tomcat-users> open and close tags:
