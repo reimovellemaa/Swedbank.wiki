@@ -3,7 +3,7 @@
 * Write `java -version` in server terminal 
 ## 2. Download Tomcati pacakge to server
 * Change directory to opt `cd /opt`
-* Download package to server `wget http://www-eu.apache.org/dist/tomcat/tomcat-9/v9.0.0.M18/src/apache-tomcat-9.0.0.M18-src.tar.gz`
+* Download package to server `wget http://www-us.apache.org/dist/tomcat/tomcat-9/v9.0.0.M18/bin/apache-tomcat-9.0.0.M18.tar.gz`
 * Make it to a file `tar xzf apache-tomcat-9.0.0.M18-src.tar.gz`
 * Put it into separate directory `mv apache-tomcat-9.0.0.M18-src tomcat9`
 ## 3. Configure environment variables
