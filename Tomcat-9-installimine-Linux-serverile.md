@@ -11,14 +11,7 @@
 * `echo "export JAVA_HOME="/usr/lib/jvm/java-8-..."" >> /etc/environment`
 * `echo "export JRE_HOME="/usr/lib/jvm/java-8-.../jre"" >> /etc/environment`
 * `source ~/.bashrc`
-## 4. Running
-* `cd /opt/tomcat9/bin/`
-* `./startup.sh`
-* if _Catalina.sh not found_ `chmod +x catalina.sh`
-
-
-
-## 5. If needed, setup user accounts
+## 4. Setup user accounts
 * `sudo nano $CATALINA_BASE/conf/tomcat-users.xml`
 
 * and add the following lines between the <tomcat-users> and </tomcat-users> open and close tags:
@@ -30,3 +23,9 @@
 * `<!-- user admin can access manager and admin section both -->`
 * `<role rolename="admin-gui" />`
 * `<user username="admin" password="_SECRET_PASSWORD_" roles="manager-gui,admin-gui" />`
+## 5. Running
+* `cd /opt/tomcat9/bin/`
+* `./startup.sh`
+* if _Catalina.sh not found_ `chmod +x catalina.sh`
+
+http://www.linuxtechi.com/install-apache-tomcat9-centos7-rhel7-ubuntu16-04/
