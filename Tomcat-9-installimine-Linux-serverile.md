@@ -3,8 +3,8 @@
 * Write `java -version` in server terminal
 * If it says 1.8 or newer go to "_**Download Tomcat package to server**_"
 * If there isn't java 8 on server run the following commands 
-`sudo apt update`
-`sudo apt install openjdk-8*`
+* `sudo apt update`
+* `sudo apt install openjdk-8*`
 ## 2. Download Tomcat package to server
 * Change directory to opt `cd /opt`
 * Download package to server `wget http://www-us.apache.org/dist/tomcat/tomcat-9/v9.0.0.M18/bin/apache-tomcat-9.0.0.M18.tar.gz`
