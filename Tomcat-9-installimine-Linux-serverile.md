@@ -1,7 +1,7 @@
 ## NB! All commands are written in server terminal
 ## 1. Make sure Java SE 8 or newer is running on server. (Needed for Tomcat 9)
 * Write `java -version` in server terminal
-* If it says 1.8 or newer go to "_Download Tomcat package to server_"
+* If it says 1.8 or newer go to "_**Download Tomcat package to server**_"
 * If there isn't java 8 on server run the following commands 
 `sudo apt update`
 `sudo apt install openjdk-8*`
