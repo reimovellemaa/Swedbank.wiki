@@ -1,3 +1,6 @@
+# **.war failid lähevad /opt/tomcat9/webapps/    kausta!**
+
+
 # Failide lisamine serverisse:
 
 ## ESIMENE MOODUS:
