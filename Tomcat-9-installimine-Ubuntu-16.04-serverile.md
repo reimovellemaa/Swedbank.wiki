@@ -11,10 +11,10 @@
 * Extract the downloaded file `tar -zxpvf apache-tomcat-9.0.0.M18.tar.gz -C /opt/`
 * Copy the contents to a directory called "tomcat9", if there is no such directory yet it will create it `mv apache-tomcat-9.0.0.M18 tomcat9`
 ## 3. Configure environment variables
-* Point Catalina home directory to our new directory `echo "export CATALINA_HOME='/opt/tomcat9/'" >> ~/.bashrc`
+* Point Catalina home directory to our new directory `echo "export CATALINA_HOME='/opt/tomcat9'" >> ~/.bashrc`
 * `source ~/.bashrc`
 ## 4. Setup user accounts
-* Open tomcat-users.xml in editor `vim /opt/tomcat/conf/tomcat-users.xml` 
+* Open tomcat-users.xml in editor `vim /opt/tomcat9/conf/tomcat-users.xml` 
 * Press _i_ to start inserting text
 * Edit the file -> add the following lines between the <tomcat-users> and </tomcat-users> open and close tags:
 
