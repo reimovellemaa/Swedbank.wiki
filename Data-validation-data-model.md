@@ -2,15 +2,15 @@
 ![Picture of conceptual model should be here](https://github.com/reimovellemaa/Swedbank/blob/master/struktuuripildid/conceptual%20model.png?raw=true)
 
 ### Basic Concepts
-Validation - set of measurement rules executed as one process
-Run - execution of validationTime Period - time dimension of data content
-Service - building block of architecture, services can be categorised to business, information, source interfaces and supporting services
+* **Validation** - set of measurement rules executed as one process
+* **Run** - execution of validationTime Period - time dimension of data content
+* **Service** - building block of architecture, services can be categorised to business, information, source interfaces and supporting services
 
-Concept - entity in conceptual model (high level data model)
-DBObject, DBColumn - database objects and columns
-Domain Type - classifier / db object domain
-Domain Value - classfier type code/object id
-Application - it application, source of the dataset
+* **Concept** - entity in conceptual model (high level data model)
+* **DBObject, DBColumn** - database objects and columns
+* **Domain Type** - classifier / db object domain
+* **Domain Value** - classfier type code/object id
+* **Application** - it application, source of the dataset
 
 Context implements clustering of dbobject content to non-overlapping subsets  -
 eg. agreements by agreement source or segmentation by segmentation category)
