@@ -1,6 +1,6 @@
 ### Mis on selgusetu? Mida Swedbankis küsida?
 * Kas kasutus ainult sisevõrgus?
-* 136 000 rida 160 000 on tühi. - mida me nende ridadega teeme? Kas need tekivad, kui andmed olid head või halvad? kas nendega arvestada? Kas pärisandmeread on ka sellised
+* 136 000 real on measure_amt väli null 160 000-st reast. - mida me nende ridadega teeme? Kas need tekivad, kui andmed olid head või halvad? kas nendega arvestada? Kas pärisandmeread on ka sellised
 * Puuduvad skaalad osade näitajate jaoks.
 
 > Vaja lahendada küsimus, kuidas interpreteerida baasiridades kontrollitulemust.
