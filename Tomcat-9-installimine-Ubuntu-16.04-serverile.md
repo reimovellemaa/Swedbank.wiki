@@ -30,7 +30,7 @@
 * If you want to discard changes press _Esc_ once, then write `:q` (to quit) and press _Enter_
 ## 5. Running
 * `cd /opt/tomcat9/bin/`
-* `./startup.sh`
+* `./catalina.sh start`
 * if _Catalina.sh not found_ `chmod +x catalina.sh`
 
 http://www.linuxtechi.com/install-apache-tomcat9-centos7-rhel7-ubuntu16-04/
