@@ -30,6 +30,8 @@ https://www.postgresql.org/docs/9.5/static/tutorial.html
 `'OBJECT_22057','COLUMN_4482','SERVICE_73',5130907,'AGREEMENT METRIC','SERVICE_73','AM_GR_M',3,'66','DOMAIN_TYPE_3','DOMAIN_VALUE_66',`
 `'SERVICE_18','APPLICATION_42','GR','2017-02-06 08:14:25');`
 
+* PL_MEASURE_FACT_PRT - konkreetne dokumentatsioon puudub, veergude nimetused on tekitatud koosolekute tulemusena ja tuletatud mutuaalsest arusaamisest, mis võib korraga esineda.
+
 ### -Kõik näidisandmed edukalt andmebaasis 12.03 seisuga
 
 -Võimalikud dashboardid:
