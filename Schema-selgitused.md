@@ -13,9 +13,9 @@
 *     `Measure_Group_ID             INT,`
 *     `Measure_Param_Id             INT,`
 *     `Measure_Text                 VARCHAR(150),`
-*     `Measure_Numeric              INT,`
-*     `Measure_Amt                  INT,`
-*     `Measure_Cnt                  INT,`
+*     `Measure_Numeric              INT,` -- Kogus pmst
+*     `Measure_Amt                  INT,` -- Raha summa
+*     `Measure_Cnt                  INT,` -- Kogus (vigade arv ntks)
 *     `Measure_Date                 INT,`
 *     `Measure_Data_Type_Code       INT,`
 *     `Validation_Rule_Id           INT,`
