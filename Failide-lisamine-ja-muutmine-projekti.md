@@ -1,10 +1,9 @@
-# **.war failid lähevad /opt/tomcat9/webapps/    kausta!**
-
-
-# Failide lisamine serverisse:
+# Failide lisamine ja muutmine gitis:
 
 ## ESIMENE MOODUS:
-Kloonid git repo https://github.com/reimovellemaa/Swedbank.git oma editori
+* Kloonid git repo https://github.com/reimovellemaa/Swedbank.git oma editori
+* Impordid Dashboardi sellest repo-st
+* Muudatused valmis, siis paremklikk projektil (Dashboard) -> Team -> Push Upstream
 
 ## TEINE MOODUS:
 1. Lood arvutis kausta, kus swedbank.sidron.ee sisu hakkad hoidma. (ntks "Swedbank")
