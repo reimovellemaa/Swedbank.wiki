@@ -1,5 +1,3 @@
-# Failide lisamine ja muutmine gitis:
-
 ## ESIMENE MOODUS:
 * Kloonid git repo https://github.com/reimovellemaa/Swedbank.git oma editori
 * Impordid Dashboardi sellest repo-st
