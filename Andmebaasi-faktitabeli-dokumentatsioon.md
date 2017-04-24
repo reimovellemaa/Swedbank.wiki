@@ -1,6 +1,4 @@
-# PL_MEASURE_FACT_PRT (täiendamisel)
-
-# Väljade kirjeldused:
+# PL_MEASURE_FACT_PRT väljade kirjeldused (täiendamisel):
 *     `Query_Id                     INT,` -- Identifikaatori väli, iga rida peab erineva väärtusega olema
 *     `Run_Id                       INT,` -- Käivitatd paketi ID, mis mõõdetud väärtuse tabelisse salvestas
 *     `Fact_Row_No                  INT,` -- Faktitabeli väärtuse reanumber
