@@ -1,5 +1,3 @@
-## Tests
-
 ### ID: FT1
 **Name:** Default view  
 **Input:** User opens SDQV in browser  
