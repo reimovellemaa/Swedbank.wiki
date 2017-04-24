@@ -173,7 +173,7 @@ Five drop-down elements that should be visible for user:
 ### ID: FT7.4
 **Name:** Drill-down from chart  
 **Precondition:** User has entered to drill-down table  
-**Input:** After the last row on the page user clicks on the button "Next" and then "Previous"
+**Input:** After the last row on the page user clicks on the button "Next" and then "Previous"  
 **Output:** For pressing button "Next", a new page of presented data must be loaded. For pressing button "Previous", a previous page of data must be loaded to user. Number of shown entries value cannot change during next or previous page loading
 
 ### ID: FT7.5
