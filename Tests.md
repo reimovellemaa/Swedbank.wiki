@@ -1,9 +1,9 @@
 ## Tests
 
 ### ID: FT1
-Name: Default view
-Input: User opens SDQV in browser
-Output: By default visualization, user is shown service group „BB Data Warehouse” with its aggregate charts. Aggregate charts have to contain following characteristics:
+**Name:** Default view  
+**Input:** User opens SDQV in browser  
+**Output:** By default visualization, user is shown service group „BB Data Warehouse” with its aggregate charts. Aggregate charts have to contain following characteristics:
 * Data Profile
 * Accuracy to Source
 * Completeness
@@ -11,50 +11,50 @@ Output: By default visualization, user is shown service group „BB Data Warehou
 * Format Conformancy
 
 ### ID: FT2
-Name: Drop-down menu of default view
-Precondition: User has SDQV default view opened
-Input: User opens service groups drop-down menu of default views upper-left corner
-Output: User is given following options to choose between:
+**Name:** Drop-down menu of default view  
+**Precondition:** User has SDQV default view opened  
+**Input:** User opens service groups drop-down menu of default views upper-left corner  
+**Output:** User is given following options to choose between:
 * Regulatory Reporting
 * Performance Management
 * BB Data Warehouse
 * Risk Management
 
 ### ID: FT3
-Name: Drop-down menu of default view: after choosing one of the four service groups
-Precondition: User has SDQV default view opened
-Input: User picks one of four service groups
-Output: According to user’s choice, component drop-down menu is shown. User can pick components of service relevant to the service group user chose in the first option
+**Name:** Drop-down menu of default view: after choosing one of the four service groups  
+**Precondition:** User has SDQV default view opened  
+**Input:** User picks one of four service groups  
+**Output:** According to user’s choice, component drop-down menu is shown. User can pick components of service relevant to the service group user chose in the first option
 
 ### ID: FT3.1
-Name: Drop-down menu of default view: components shown after choosing first of the four service groups
-Precondition: User has SDQV default view opened
-Input: User picks first given choice „Regulatory Reporting” from the drop-down menu of service group names
-Output: After choosing „Regulatory Reporting” option, a second drop-down options appear and in that user can pick from following components: SERVICE_140, SERVICE_141, SERVICE_142, SERVICE_143, SERVICE_144, SERVICE_174, SERVICE_184, SERVICE_185, SERVICE_186, SERVICE_190
+**Name:** Drop-down menu of default view: components shown after choosing first of the four service groups  
+**Precondition:** User has SDQV default view opened  
+**Input:** User picks first given choice „Regulatory Reporting” from the drop-down menu of service group names  
+**Output:** After choosing „Regulatory Reporting” option, a second drop-down options appear and in that user can pick from following components: SERVICE_140, SERVICE_141, SERVICE_142, SERVICE_143, SERVICE_144, SERVICE_174, SERVICE_184, SERVICE_185, SERVICE_186, SERVICE_190
 
 ### ID: FT3.2
-Name: Drop-down menu of default view: components shown after choosing second of the four service groups
-Precondition: User has SDQV default view opened
-Input: User picks second given choice „Performance Management” from the drop-down menu of service group names
-Output: After choosing „Performance Management” option, a second drop-down options appear and in that user can pick from following components: SERVICE_107, SERVICE_127, SERVICE_128, SERVICE_129, SERVICE_130, SERVICE_131, SERVICE_132, SERVICE_133, SERVICE_134, SERVICE_135, SERVICE_136, SERVICE_137, SERVICE_138, SERVICE_139, SERVICE_145, SERVICE_146, SERVICE_147, SERVICE_148, SERVICE_149, SERVICE_166, SERVICE_188
+**Name:** Drop-down menu of default view: components shown after choosing second of the four service groups  
+**Precondition:** User has SDQV default view opened  
+**Input:** User picks second given choice „Performance Management” from the drop-down menu of service group names  
+**Output:** After choosing „Performance Management” option, a second drop-down options appear and in that user can pick from following components: SERVICE_107, SERVICE_127, SERVICE_128, SERVICE_129, SERVICE_130, SERVICE_131, SERVICE_132, SERVICE_133, SERVICE_134, SERVICE_135, SERVICE_136, SERVICE_137, SERVICE_138, SERVICE_139, SERVICE_145, SERVICE_146, SERVICE_147, SERVICE_148, SERVICE_149, SERVICE_166, SERVICE_188
 
 ### ID: FT3.3
-Name: Drop-down menu of default view: components shown after choosing third of the four service groups
-Precondition: User has SDQV default view opened
-Input: User picks third given choice „BB Data Warehouse” from the drop-down menu of service group names
-Output: After choosing „BB Data Warehouse” option, a second drop-down options appear and in that user can pick from following components: SERVICE_10 to SERVICE_106 and all the numbered services sequentially between
+**Name:** Drop-down menu of default view: components shown after choosing third of the four service groups  
+**Precondition:** User has SDQV default view opened  
+**Input:** User picks third given choice „BB Data Warehouse” from the drop-down menu of service group names  
+**Output:** After choosing „BB Data Warehouse” option, a second drop-down options appear and in that user can pick from following components: SERVICE_10 to SERVICE_106 and all the numbered services sequentially between
 
 ### ID: FT3.4
-Name: Drop-down menu of default view: components shown after choosing last of the four service groups
-Precondition: User has SDQV default view opened
-Input: User picks last given choice „Risk Management” from the drop-down menu of service group names
-Output: After choosing „Risk Management” option, a second drop-down options appear and in that user can pick from following components: SERVICE_110, SERVICE_111, SERVICE_123, SERVICE_150, SERVICE_151, SERVICE_152, SERVICE_153, SERVICE_154, SERVICE_155, SERVICE_156, SERVICE_157, SERVICE_158, SERVICE_163, SERVICE_164, SERVICE_165, SERVICE_167, SERVICE_168, SERVICE_169, SERVICE_170, SERVICE_171, SERVICE_172, SERVICE_180, SERVICE_187, SERVICE_191, SERVICE_194, SERVICE_195
+**Name:** Drop-down menu of default view: components shown after choosing last of the four service groups  
+**Precondition:** User has SDQV default view opened  
+**Input:** User picks last given choice „Risk Management” from the drop-down menu of service group names  
+**Output:** After choosing „Risk Management” option, a second drop-down options appear and in that user can pick from following components: SERVICE_110, SERVICE_111, SERVICE_123, SERVICE_150, SERVICE_151, SERVICE_152, SERVICE_153, SERVICE_154, SERVICE_155, SERVICE_156, SERVICE_157, SERVICE_158, SERVICE_163, SERVICE_164, SERVICE_165, SERVICE_167, SERVICE_168, SERVICE_169, SERVICE_170, SERVICE_171, SERVICE_172, SERVICE_180, SERVICE_187, SERVICE_191, SERVICE_194, SERVICE_195
 
 ### ID: FT4
-Name: Charts shown after choosing service component
-Precondition: User has SDQV default view opened and has chosen one of the four service groups
-Input: User picks component in the drop-down list relevant to the service group chosen step before
-Output: User is shown five aggregate charts about the chosen service group component:
+**Name:** Charts shown after choosing service component  
+**Precondition:** User has SDQV default view opened and has chosen one of the four service groups  
+**Input:** User picks component in the drop-down list relevant to the service group chosen step before  
+**Output:** User is shown five aggregate charts about the chosen service group component:
 * Data Profile
 * Accuracy to Source
 * Completeness
@@ -62,22 +62,22 @@ Output: User is shown five aggregate charts about the chosen service group compo
 * Format Conformancy
 
 ### ID: FT5
-Name: Navigation menu
-Precondition: User has SDQV opened in browser
-Input: It does not matter on what of three pages the user is on – navigation menu is always present with two options: Charts generation, Home
-Output: Content with relevant subject appears for the page the user has choseon from navigation menu. By default and in this case it is „Home” page and the menu element is  visibly active for navigation purposes
+**Name:** Navigation menu  
+**Precondition:** User has SDQV opened in browser  
+**Input:** It does not matter on what of three pages the user is on – navigation menu is always present with two options: Charts generation, Home  
+**Output:** Content with relevant subject appears for the page the user has choseon from navigation menu. By default and in this case it is „Home” page and the menu element is  visibly active for navigation purposes
 
 ### ID: FT5.1
-Name: Stepping between navigation menu elements
-Preconditon: User has SDQV opened in browser
-Input: User navigates to „Charts generation” page through navigation menu
-Output: User is given page with a list of drop-down boxes which make possible to filter certain data from the database and create a chart from it with relevant information. Also the navigation menu element must be visibly active for navigation purposes
+**Name:** Stepping between navigation menu elements  
+**Preconditon:** User has SDQV opened in browser  
+**Input:** User navigates to „Charts generation” page through navigation menu  
+**Output:** User is given page with a list of drop-down boxes which make possible to filter certain data from the database and create a chart from it with relevant information. Also the navigation menu element must be visibly active for navigation purposes
 
 ### ID: FT5.2
-Name: Stepping between navigation menu elemens
-Precondition: User has navigated to „Charts generation” page
-Input: While being on „Charts generation” page, user can navigate to „Home” page through navigation menu by pressing on menu element
-Output: User is brought from „Charts generation” page to „Home” page and service group „BB Data Warehouse” default view with its five aggregate charts are visible.  Aggregate charts have to contain following characteristics:
+**Name:** Stepping between navigation menu elemens  
+**Precondition:** User has navigated to „Charts generation” page  
+**Input:** While being on „Charts generation” page, user can navigate to „Home” page through navigation menu by pressing on menu element  
+**Output:** User is brought from „Charts generation” page to „Home” page and service group „BB Data Warehouse” default view with its five aggregate charts are visible.  Aggregate charts have to contain following characteristics:
 * Data Profile
 * Accuracy to Source
 * Completeness
@@ -86,10 +86,10 @@ Output: User is brought from „Charts generation” page to „Home” page and
 Also without any click there should be present default drop-down menu of service group names
 
 ### ID: FT6
-Name: Charts generation
-Preconditon: User has SDQV opened in browser
-Input: User navigates through „Charts generation” menu button to relevant page
-Output: User is given five drop-downs thorugh which is possible to create query towards database.
+**Name:** Charts generation  
+**Preconditon:** User has SDQV opened in browser  
+**Input:** User navigates through „Charts generation” menu button to relevant page  
+**Output:** User is given five drop-downs thorugh which is possible to create query towards database.
 Five drop-down elements that should be visible for user:
 * Chart
 * Service Domain Name
@@ -99,33 +99,33 @@ Five drop-down elements that should be visible for user:
 * Validation Rule
 
 ### ID: FT6.1
-Name: Charts generation
-Preconditon: User has navigated to „Charts navigation” page
-Input: User clicks on „Chart” drop-down box
-Output: User is proposed validations list according to chosen component: „Bar”, „Line”, „Heatmap”, „Map”, „Donut”
+**Name:** Charts generation  
+**Preconditon:** User has navigated to „Charts navigation” page  
+**Input:** User clicks on „Chart” drop-down box  
+**Output:** User is proposed validations list according to chosen component: „Bar”, „Line”, „Heatmap”, „Map”, „Donut”
 
 ### ID: FT6.2
-Name: Charts generation
-Preconditon: User has navigated to „Charts navigation” page
-Input: User clicks on „Service Domain Name” drop-down box
-Output: User is proposed two options: „Information Service”, „Business Service” and „All”
+**Name:** Charts generation  
+**Preconditon:** User has navigated to „Charts navigation” page  
+**Input:** User clicks on „Service Domain Name” drop-down box  
+**Output:** User is proposed two options: „Information Service”, „Business Service” and „All”
 
 ### ID: FT6.3
-Name: Charts generation
-Preconditon: User has navigated to „Charts navigation” page
-Input: User clicks on „Service Group Name” drop-down box
-Output: User is proposed four options: „All”, „Regulatory Reporting”, „Performance Management”, „BB Data Warehouse”, „Risk Management”
+**Name:** Charts generation  
+**Preconditon:** User has navigated to „Charts navigation” page  
+**Input:** User clicks on „Service Group Name” drop-down box  
+**Output:** User is proposed four options: „All”, „Regulatory Reporting”, „Performance Management”, „BB Data Warehouse”, „Risk Management”
 
 ### ID: FT6.4
-Name: Charts generation
-Preconditon: User has navigated to „Charts navigation” page
-Input: User clicks on „Service Component” drop-down box
-Output: User is proposed services list according to previously chosen group. Services list is provided in the format of „SERVICE_##” or „SERVICE_###”
+**Name:** Charts generation  
+**Preconditon:** User has navigated to „Charts navigation” page  
+**Input:** User clicks on „Service Component” drop-down box  
+**Output:** User is proposed services list according to previously chosen group. Services list is provided in the format of „SERVICE_##” or „SERVICE_###”
 
 ### ID: FT7
-Name: Drill-Down from Chart
-Precondition: User has predefined filtered chart generated
-Input: User clicks on chart area where data is correct or incorrect
-Output: User is taken to „Advanced” page and given the table rows where the error is present. Or if the user chose valid data drill-down then valida data set is shown
+**Name:** Drill-Down from Chart  
+**Precondition:** User has predefined filtered chart generated  
+**Input:** User clicks on chart area where data is correct or incorrect  
+**Output:** User is taken to „Advanced” page and given the table rows where the error is present. Or if the user chose valid data drill-down then valida data set is shown
 
 
