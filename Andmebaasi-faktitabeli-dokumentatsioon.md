@@ -1,4 +1,4 @@
-# Faktitabeli PL_MEASURE_FACT_PRT dokumentatsioon (täiendamisel)
+# PL_MEASURE_FACT_PRT (täiendamisel)
 
 # Väljade kirjeldused:
 *     `Query_Id                     INT,` -- Identifikaatori väli, iga rida peab erineva väärtusega olema
