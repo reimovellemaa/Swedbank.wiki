@@ -152,4 +152,8 @@ Five drop-down elements that should be visible for user:
 **Input:** User clicks on chart area where data is correct or incorrect  
 **Output:** User is taken to „Advanced” page and given the table rows where the error is present. Or if the user chose valid data drill-down then valida data set is shown
 
-
+### ID: FT7.1
+**Name:** Drill-Down from Chart  
+**Precondition:** User has entered to drill-down table  
+**Input:** User clicks on upward and downward arrows next to column "Measure result" where data is incorrect  
+**Output:** For clicking upwards arrow user is given column sort starting from the lowest measurement number. For clicking downwards arrow user is given column sort from the highest measurement number.
