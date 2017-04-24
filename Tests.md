@@ -165,12 +165,24 @@ Five drop-down elements that should be visible for user:
 **Output:** For every visible drill-down table row the location of incomplete/incorrect data value must be shown. There has to be visibly present a number of column and a number of row where the fault lies
 
 ### ID: FT7.3
+**Name:** Drill-down from chart  
+**Precondition:** User has entered to drill-down table  
+**Input:** User selects from upper-left drop-down list ("Show" + entry + "entries") values 10, 25, 50 and 100  
+**Output:** Drill-down table is showing relevant entries according to the value user chose. For showing 10 entries, the drill-down table must consist of 10 rows per page. For 25 entries there must be 25 rows per page. For 50 entries there must be 50 rows per page and for 100 entries there must be 100 rows per page
+
+### ID: FT7.4
+**Name:** Drill-down from chart  
+**Precondition:** User has entered to drill-down table  
+**Input:** After the last row on the page user click on the button "Next" and then "Previous"
+**Output:** For pressing button "Next", a new page of presented data must be loaded. For pressing button "Previous", a previous page of data must be loaded to user. Number of shown entries value cannot change during next or previous page loading
+
+### ID: FT7.5
 **Name:** Search from drill-down table  
 **Precondition:** User has entered to drill-down table  
 **Input:** User views to the upper-right corner of the content of drill-down table  
 **Output:** User can identify a search box with name "Search:" that corresponds to the opened drill-down table
 
-### ID: FT7.4
+### ID: FT7.6
 **Name:** Search from drill-down table  
 **Precondition:** User has entered to drill-down table  
 **Input:** User enters to the search box some number visible from the unsorted drill-down table  
