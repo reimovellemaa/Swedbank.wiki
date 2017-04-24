@@ -102,19 +102,32 @@ Five drop-down elements that should be visible for user:
 **Name:** Charts generation  
 **Preconditon:** User has navigated to „Charts navigation” page  
 **Input:** User clicks on „Chart” drop-down box  
-**Output:** User is proposed validations list according to chosen component: „Bar”, „Line”, „Heatmap”, „Map”, „Donut”
+**Output:** User is proposed validations list according to chosen component:
+* Bar
+* Line
+* Heatmap
+* Map
+* Donut
 
 ### ID: FT6.2
 **Name:** Charts generation  
 **Preconditon:** User has navigated to „Charts navigation” page  
 **Input:** User clicks on „Service Domain Name” drop-down box  
-**Output:** User is proposed two options: „Information Service”, „Business Service” and „All”
+**Output:** User is proposed three options:
+* All
+* Information Service
+* Business Service
 
 ### ID: FT6.3
 **Name:** Charts generation  
 **Preconditon:** User has navigated to „Charts navigation” page  
 **Input:** User clicks on „Service Group Name” drop-down box  
-**Output:** User is proposed four options: „All”, „Regulatory Reporting”, „Performance Management”, „BB Data Warehouse”, „Risk Management”
+**Output:** User is proposed five options:
+* All
+* Regulatory Reporting
+* Performance Management
+* BB Data Warehouse
+* Risk Management
 
 ### ID: FT6.4
 **Name:** Charts generation  
