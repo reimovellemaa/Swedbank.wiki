@@ -173,17 +173,29 @@ Five drop-down elements that should be visible for user:
 ### ID: FT7.4
 **Name:** Drill-down from chart  
 **Precondition:** User has entered to drill-down table  
-**Input:** After the last row on the page user click on the button "Next" and then "Previous"
+**Input:** After the last row on the page user clicks on the button "Next" and then "Previous"
 **Output:** For pressing button "Next", a new page of presented data must be loaded. For pressing button "Previous", a previous page of data must be loaded to user. Number of shown entries value cannot change during next or previous page loading
 
 ### ID: FT7.5
+**Name:** Drill-down from chart  
+**Precondition:** User has entered to drill-down table  
+**Input:** After the last database row on the page user clicks on the button where number two is shown and after that number four and finally number one  
+**Output:** For pressing button "2", a new page of presented data must be loaded. For pressing button "4", another page of data must be loaded to user. After pressing number "1", user must be loaded the same set of data for page that was shown when opening the drill-down table for specific chart. Number of shown entries value cannot change in page loading during this test
+
+### ID: FT7.6
 **Name:** Search from drill-down table  
 **Precondition:** User has entered to drill-down table  
 **Input:** User views to the upper-right corner of the content of drill-down table  
 **Output:** User can identify a search box with name "Search:" that corresponds to the opened drill-down table
 
-### ID: FT7.6
+### ID: FT7.7
 **Name:** Search from drill-down table  
 **Precondition:** User has entered to drill-down table  
 **Input:** User enters to the search box some number visible from the unsorted drill-down table  
 **Output:** User is only shown rows of drill-down table where the value user entered in the search box is present at least in one column of the row. Search works on all columns and rows of the table
+
+### ID: FT8
+**Name:** Multi-browser test  
+**Precondition:** User has three different types of browsers installed - Internet Explorer 11, Mozilla Firefox, Google Chrome  
+**Input:** User opens three mentioned browsers simultaneously or separately and naviagtes to url: sidron.ee/Swedbank  
+**Output:**  In all three browsers user is shown same options and values. All functions work the same way as intended. Minor style differences are allowed but it must not block page functioning
