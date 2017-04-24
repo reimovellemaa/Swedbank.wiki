@@ -156,7 +156,7 @@ Five drop-down elements that should be visible for user:
 **Name:** Drill-down from chart  
 **Precondition:** User has entered to drill-down table  
 **Input:** User clicks on upward and downward arrows next to column "Measure result" where data is incorrect  
-**Output:** For clicking upwards arrow user is given column sort starting from the lowest measurement number. For clicking downwards arrow user is given column sort from the highest measurement number  
+**Output:** For clicking upwards arrow user is given column sort starting from the lowest measurement number. For clicking downwards arrow user is given column sort from the highest measurement number
 
 ### ID: FT7.2
 **Name:** Drill-down from chart  
@@ -165,13 +165,13 @@ Five drop-down elements that should be visible for user:
 **Output:** For every visible drill-down table row the location of incomplete/incorrect data value must be shown. There has to be visibly present a number of column and a number of row where the fault lies
 
 ### ID: FT7.3
-**Name:** Search from drill-down table
+**Name:** Search from drill-down table  
 **Precondition:** User has entered to drill-down table  
-**Input:** User views to the upper-right corner of the content of drill-down table
+**Input:** User views to the upper-right corner of the content of drill-down table  
 **Output:** User can identify a search box with name "Search:" that corresponds to the opened drill-down table
 
 ### ID: FT7.4
-**Name:** Search from drill-down table
+**Name:** Search from drill-down table  
 **Precondition:** User has entered to drill-down table  
-**Input:** User enters number to the search box
+**Input:** User enters number to the search box  
 **Output:** For every visible drill-down table row the location of incomplete/incorrect data value must be shown. There has to be visibly present a number of column and a number of row where the fault lies
