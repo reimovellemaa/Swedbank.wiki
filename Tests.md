@@ -8,7 +8,7 @@
 * Accuracy to Source
 * Completeness
 * Consistency
-* Format Conformancy
+* Format Conformance
 
 ### ID: FT2
 **Name:** Drop-down menu of default view  
@@ -59,13 +59,13 @@
 * Accuracy to Source
 * Completeness
 * Consistency
-* Format Conformancy
+* Format Conformance
 
 ### ID: FT5
 **Name:** Navigation menu  
 **Precondition:** User has SDQV opened in browser  
 **Input:** It does not matter on what of three pages the user is on – navigation menu is always present with two options: Charts generation, Home  
-**Output:** Content with relevant subject appears for the page the user has choseon from navigation menu. By default and in this case it is „Home” page and the menu element is  visibly active for navigation purposes
+**Output:** Content with relevant subject appears for the page the user has chosen from navigation menu. By default and in this case it is „Home” page and the menu element is  visibly active for navigation purposes
 
 ### ID: FT5.1
 **Name:** Stepping between navigation menu elements  
@@ -74,7 +74,7 @@
 **Output:** User is given page with a list of drop-down boxes which make possible to filter certain data from the database and create a chart from it with relevant information. Also the navigation menu element must be visibly active for navigation purposes
 
 ### ID: FT5.2
-**Name:** Stepping between navigation menu elemens  
+**Name:** Stepping between navigation menu elements  
 **Precondition:** User has navigated to „Charts generation” page  
 **Input:** While being on „Charts generation” page, user can navigate to „Home” page through navigation menu by pressing on menu element  
 **Output:** User is brought from „Charts generation” page to „Home” page and service group „BB Data Warehouse” default view with its five aggregate charts are visible.  Aggregate charts have to contain following characteristics:
@@ -147,19 +147,31 @@ Five drop-down elements that should be visible for user:
 **Output:** User is proposed services list according to previously chosen group. Services list is provided in the format of „SERVICE_##” or „SERVICE_###”
 
 ### ID: FT7
-**Name:** Drill-Down from Chart  
+**Name:** Drill-down from chart  
 **Precondition:** User has predefined filtered chart generated  
 **Input:** User clicks on chart area where data is correct or incorrect  
 **Output:** User is taken to „Advanced” page and given the table rows where the error is present. Or if the user chose valid data drill-down then valida data set is shown
 
 ### ID: FT7.1
-**Name:** Drill-Down from Chart  
+**Name:** Drill-down from chart  
 **Precondition:** User has entered to drill-down table  
 **Input:** User clicks on upward and downward arrows next to column "Measure result" where data is incorrect  
 **Output:** For clicking upwards arrow user is given column sort starting from the lowest measurement number. For clicking downwards arrow user is given column sort from the highest measurement number  
 
 ### ID: FT7.2
-**Name:** Drill-Down from Chart  
+**Name:** Drill-down from chart  
 **Precondition:** User has entered to drill-down table  
 **Input:** User views drill-down table columns "Col nr" and "Row nr"  
+**Output:** For every visible drill-down table row the location of incomplete/incorrect data value must be shown. There has to be visibly present a number of column and a number of row where the fault lies
+
+### ID: FT7.3
+**Name:** Search from drill-down table
+**Precondition:** User has entered to drill-down table  
+**Input:** User views to the upper-right corner of the content of drill-down table
+**Output:** User can identify a search box with name "Search:" that corresponds to the opened drill-down table
+
+### ID: FT7.4
+**Name:** Search from drill-down table
+**Precondition:** User has entered to drill-down table  
+**Input:** User enters number to the search box
 **Output:** For every visible drill-down table row the location of incomplete/incorrect data value must be shown. There has to be visibly present a number of column and a number of row where the fault lies
