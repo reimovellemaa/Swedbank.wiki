@@ -1,23 +1,20 @@
-# Schema selgitus
-### _Kui tihti välju uuendatakse?_
-### _Kui palju ridu meil vaja on?_
-### _Mis andmeid meil üldse vaja on?_
-### ..
-## Väljade kirjeldused:
-*     `Query_Id                     INT, -- identifikaatori väli, iga rida peab erineva väärtusega olema`
-*     `Run_Id                       INT, -- ..`
-*     `Fact_Row_No                  INT,`
-*     `Fact_Col_No                  INT,`
-*     `Measure_Fact_Date            VARCHAR(150),`
-*     `Run_Country_ShortName        VARCHAR(150),`
+# Faktitabeli PL_MEASURE_FACT_PRT dokumentatsioon (täiendamisel)
+
+# Väljade kirjeldused:
+*     `Query_Id                     INT,` -- Identifikaatori väli, iga rida peab erineva väärtusega olema
+*     `Run_Id                       INT,` -- Käivitatd paketi ID, mis mõõdetud väärtuse tabelisse salvestas
+*     `Fact_Row_No                  INT,` -- Faktitabeli väärtuse reanumber
+*     `Fact_Col_No                  INT,` -- Faktitabeli väärtuse veerunumber
+*     `Measure_Fact_Date            VARCHAR(150),` -- Mõõtmiskuupäev (päevane, nädalane, kuine, aastane)
+*     `Run_Country_ShortName        VARCHAR(150),` -- 
 *     `Measure_Group_ID             INT,`
 *     `Measure_Param_Id             INT,`
-*     `Measure_Text                 VARCHAR(150),`
-*     `Measure_Numeric              INT,` -- Kogus pmst
-*     `Measure_Amt                  INT,` -- Raha summa
-*     `Measure_Cnt                  INT,` -- Kogus (vigade arv ntks)
+*     `Measure_Text                 VARCHAR(150),` -- Mõõtmistulemus stringina
+*     `Measure_Numeric              INT,` -- Kogus, summa, mõni muu numbriline väärtus
+*     `Measure_Amt                  INT,` -- Protsent (küll aga on andmetes selle välja puhul väga imelike väärtuseid)
+*     `Measure_Cnt                  INT,` -- Kogus (nt. vigade arv)
 *     `Measure_Date                 INT,`
-*     `Measure_Data_Type_Code       INT,`
+*     `Measure_Data_Type_Code       INT,` -- Viitab, mis tüüpi mõõtmisega on tegu (2 - protsent, 3 - kogus/summa/muu)
 *     `Validation_Rule_Id           INT,`
 *     `Measure_Type                 INT,`
 *     `Measure_Type_Name            INT,`
@@ -37,5 +34,5 @@
 *     `Context_Value_Desc           VARCHAR(150),`
 *     `Context_Service_ShortName    VARCHAR(150),`
 *     `Context_Application_Name     VARCHAR(150),`
-*     `Country_ShortName            VARCHAR(150),`
-*     `Run_DtTm                     VARCHAR(150)`
+*     `Country_ShortName            VARCHAR(150),` -- Riigi lühend (EE/LV/LT/GR)
+*     `Run_DtTm                     VARCHAR(150)`  -- Mõõtmistulemuse tabelisse salvestanud paketi käivitamise kuupäev
