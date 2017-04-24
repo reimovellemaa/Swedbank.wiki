@@ -4,21 +4,21 @@
 Name: Default view
 Input: User opens SDQV in browser
 Output: By default visualization, user is shown service group „BB Data Warehouse” with its aggregate charts. Aggregate charts have to contain following characteristics:
-•	Data Profile
-•	Accuracy to Source
-•	Completeness
-•	Consistency
-•	Format Conformancy
+* Data Profile
+* Accuracy to Source
+* Completeness
+* Consistency
+* Format Conformancy
 
 ### ID: FT2
 Name: Drop-down menu of default view
 Precondition: User has SDQV default view opened
 Input: User opens service groups drop-down menu of default views upper-left corner
 Output: User is given following options to choose between:
-•	Regulatory Reporting
-•	Performance Management
-•	BB Data Warehouse
-•	Risk Management
+* Regulatory Reporting
+* Performance Management
+* BB Data Warehouse
+* Risk Management
 
 ### ID: FT3
 Name: Drop-down menu of default view: after choosing one of the four service groups
@@ -55,11 +55,11 @@ Name: Charts shown after choosing service component
 Precondition: User has SDQV default view opened and has chosen one of the four service groups
 Input: User picks component in the drop-down list relevant to the service group chosen step before
 Output: User is shown five aggregate charts about the chosen service group component:
-•	Data Profile
-•	Accuracy to Source
-•	Completeness
-•	Consistency
-•	Format Conformancy
+* Data Profile
+* Accuracy to Source
+* Completeness
+* Consistency
+* Format Conformancy
 
 ### ID: FT5
 Name: Navigation menu
@@ -78,11 +78,11 @@ Name: Stepping between navigation menu elemens
 Precondition: User has navigated to „Charts generation” page
 Input: While being on „Charts generation” page, user can navigate to „Home” page through navigation menu by pressing on menu element
 Output: User is brought from „Charts generation” page to „Home” page and service group „BB Data Warehouse” default view with its five aggregate charts are visible.  Aggregate charts have to contain following characteristics:
-•	Data Profile
-•	Accuracy to Source
-•	Completeness
-•	Consistency
-•	Format Conformancy
+* Data Profile
+* Accuracy to Source
+* Completeness
+* Consistency
+* Format Conformancy
 Also without any click there should be present default drop-down menu of service group names
 
 ### ID: FT6
@@ -91,12 +91,12 @@ Preconditon: User has SDQV opened in browser
 Input: User navigates through „Charts generation” menu button to relevant page
 Output: User is given five drop-downs thorugh which is possible to create query towards database.
 Five drop-down elements that should be visible for user:
-•	Chart
-•	Service Domain Name
-•	Service Group Name
-•	Service Component
-•	Component Validation
-•	Validation Rule
+* Chart
+* Service Domain Name
+* Service Group Name
+* Service Component
+* Component Validation
+* Validation Rule
 
 ### ID: FT6.1
 Name: Charts generation
