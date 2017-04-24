@@ -45,7 +45,7 @@ https://www.postgresql.org/docs/9.5/static/tutorial.html
 *Bootstrap raamistik koos templatega
 
 ### -Dashboardiks valitud Bootstrap raamistik koos templatega 12.03 seisuga
-Dashboardi live link: sidron.swedbank.ee
+Dashboardi live link: sidron.ee/Swedbank
 
 ### -Serverina kasutusel AWS - Amazon Web Services
 Serveri peale sai installitud Linux Ubuntu. Olemas nii DNS kui ka public IP.
@@ -54,7 +54,7 @@ Serveri peale sai installitud Linux Ubuntu. Olemas nii DNS kui ka public IP.
 https://github.com/reimovellemaa/Swedbank
 
 -Iga meeskonna liige saab oma lokaalis teha muudatusi ning siis need ühisesse GITi pushida.
-Sellest omakorda toimub automaante laadimine serverisse. (AWSi peal hetkel ei tööta)
+Sellest omakorda toimub automaante laadimine serverisse (AWSi peal hetkel antud funktsioon ei tööta).
 
 ## Loodava tarkvara nõuded Swedbanki poolt (inglise keeles):
 
