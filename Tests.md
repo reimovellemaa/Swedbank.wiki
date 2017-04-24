@@ -199,3 +199,9 @@ Five drop-down elements that should be visible for user:
 **Precondition:** User has three different types of browsers installed - Internet Explorer 11, Mozilla Firefox, Google Chrome  
 **Input:** User opens three mentioned browsers simultaneously or separately and naviagtes to url: sidron.ee/Swedbank  
 **Output:**  In all three browsers user is shown same options and values. All functions work the same way as intended. Minor style differences are allowed but it must not block page functioning
+
+### ID: FT8
+**Name:** Functions response time  
+**Precondition:** User opens SDQV in browser  
+**Input:** User goes to "Charts navigation". Builds itself a query to database and to visualizes a chart of it through button "Generate". In chart view, user clicks on the correct or incorrect data portion and is given drill-down of the relevant data in "Advanced" page view. User changes shown entries per page from 10 to 100 and vice versa     
+**Output:**  All those actions per click must not take more time than 1-2 seconds. Loading speed cannot be hampered by current size of dataset
