@@ -173,5 +173,5 @@ Five drop-down elements that should be visible for user:
 ### ID: FT7.4
 **Name:** Search from drill-down table  
 **Precondition:** User has entered to drill-down table  
-**Input:** User enters number to the search box  
-**Output:** For every visible drill-down table row the location of incomplete/incorrect data value must be shown. There has to be visibly present a number of column and a number of row where the fault lies
+**Input:** User enters to the search box some number visible from the unsorted drill-down table  
+**Output:** User is only shown rows of drill-down table where the value user entered in the search box is present at least in one column of the row. Search works on all columns and rows of the table
