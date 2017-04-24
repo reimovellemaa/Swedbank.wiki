@@ -92,6 +92,7 @@ Also without any click there should be present default drop-down menu of service
 **Output:** User is given five drop-downs thorugh which is possible to create query towards database.
 Five drop-down elements that should be visible for user:
 * Chart
+* Country
 * Service Domain Name
 * Service Group Name
 * Service Component
@@ -112,13 +113,23 @@ Five drop-down elements that should be visible for user:
 ### ID: FT6.2
 **Name:** Charts generation  
 **Preconditon:** User has navigated to „Charts navigation” page  
+**Input:** User clicks on „Country” drop-down box  
+**Output:** User is proposed validations list according to chosen component:
+* All(GR)
+* EE
+* LV
+* LT
+
+### ID: FT6.3
+**Name:** Charts generation  
+**Preconditon:** User has navigated to „Charts navigation” page  
 **Input:** User clicks on „Service Domain Name” drop-down box  
 **Output:** User is proposed three options:
 * All
 * Information Service
 * Business Service
 
-### ID: FT6.3
+### ID: FT6.4
 **Name:** Charts generation  
 **Preconditon:** User has navigated to „Charts navigation” page  
 **Input:** User clicks on „Service Group Name” drop-down box  
@@ -129,7 +140,7 @@ Five drop-down elements that should be visible for user:
 * BB Data Warehouse
 * Risk Management
 
-### ID: FT6.4
+### ID: FT6.5
 **Name:** Charts generation  
 **Preconditon:** User has navigated to „Charts navigation” page  
 **Input:** User clicks on „Service Component” drop-down box  
