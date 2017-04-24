@@ -195,13 +195,25 @@ Five drop-down elements that should be visible for user:
 **Output:** User is only shown rows of drill-down table where the value user entered in the search box is present at least in one column of the row. Search works on all columns and rows of the table
 
 ### ID: FT8
+**Name:** Adding a date  
+**Precondition:** User has navigated to "Charts generation" page  
+**Input:** User clicks on the first date box and selects random starting date from the drop-down calendar. After that clicks on second date box and selects an random ending date from the drop-down calendar  
+**Output:** Exact chosen dates from the two calendars must appear in the date box formatted as YYYY-MM-DD
+
+### ID: FT8.1
+**Name:** Adding a date  
+**Precondition:** User has navigated to "Charts generation" page  
+**Input:** User enters starting date to the first date box and to the second date box an ending date. Both in format of YYYY-MM-DD  
+**Output:** Manually entered dates must correspond to the active dates (blue background) in drop-down calendar shown
+
+### ID: NFT1
 **Name:** Multi-browser test  
 **Precondition:** User has three different types of browsers installed - Internet Explorer 11, Mozilla Firefox, Google Chrome  
 **Input:** User opens three mentioned browsers simultaneously or separately and naviagtes to url: sidron.ee/Swedbank  
 **Output:**  In all three browsers user is shown same options and values. All functions work the same way as intended. Minor style differences are allowed but it must not block page functioning
 
-### ID: FT9
+### ID: NFT2
 **Name:** Functions response time  
 **Precondition:** User opens SDQV in browser  
-**Input:** User goes to "Charts navigation". Builds itself a query to database and to visualizes a chart of it through button "Generate". In chart view, user clicks on the correct or incorrect data portion and is given drill-down of the relevant data in "Advanced" page view. User changes shown entries per page from 10 to 100 and vice versa     
+**Input:** User goes to "Charts navigation". Builds itself a query to database and visualizes a chart of it through button "Generate". In chart view user clicks on the correct or incorrect data portion and is given drill-down of the relevant data in "Advanced" page view. User changes shown entries per page from 10 to 100 and vice versa  
 **Output:**  All those actions per click must not take more time than 1-2 seconds. Loading speed cannot be hampered by current size of dataset
