@@ -1,11 +1,12 @@
-Eeldused: 
+Eeldused:
+ 
 1) root-õigustega server (me kasutasime Ubuntu 16.04 serverit)
 2) Putty(serverile terminalist ligipääsemiseks)
 3) PostgreSQL andmebaas (koos andmetega)
 4) FileZilla (.war faili tõstmiseks serverisse)
 
+Installatsioonijuhend:
 
-Installeerimine
 1) Installi Java 8+: http://www.linuxtechi.com/install-apache-tomcat9-centos7-rhel7-ubuntu16-04/
 2) Installi ja seadista Tomcat 9+ soovitatavalt /opt/tomcat9 kausta ja anna tavakasutajale selle kausta kirjutusõigused, sest muidu ei saa hiljem .war faili kerge vaevaga sinna tõsta: http://www.linuxtechi.com/install-apache-tomcat9-centos7-rhel7-ubuntu16-04/
 3) Eeldus on, et andmed asuvad juba PostgreSQL andmebaasis, kuid siiski selgitus:
