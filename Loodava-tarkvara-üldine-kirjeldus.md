@@ -1,0 +1,1 @@
+Loodud tarkvara on mõeldud andmetest probleemsete kohtade leidmise jaoks..
