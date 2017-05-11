@@ -1,0 +1,1 @@
+(feature list) ja peamise funktsionaalsuse kirjeldus
