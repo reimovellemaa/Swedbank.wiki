@@ -1,0 +1,1 @@
+- Siin ei ole silmas peetud detailset user manuali, vaid lühikirjeldust ühele või mitmele kasutusloole, et oleks selge, kuidas osapool saab loodud tarkvara kasutada. 
