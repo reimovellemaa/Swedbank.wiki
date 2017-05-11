@@ -14,6 +14,7 @@ Impordi andmed andmebaasi
 4) Valmista projekt endal arvutis ette:
 *Klooni omale giti repo https://github.com/reimovellemaa/Swedbank.git Eclipse Neon-iga
 *Impordi projekt ("Dashboard") enda arvutisse (Kloonitud repole paremklikk -> Import projects -> Next -> Linnuke "Dashboardile" -> Finish)
+*Paremklikk Dashboard'il -> Build path -> Configure build path -> Libraries, siin peab kasutusel olema jdk1.8+ ja kindlasti mitte jre
 *Paremklikk Dashboard'il -> Team -> Run as -> Maven generate-sources (See installib maveni dependencied)
 *Siin etapis muuta projekti, kui on soov muudatusi teha projektile.
 *Paremklikk Dashboard'il -> Run as -> Maven build... [Goali reale kirjutada: clean install] -> Run (Konsooli peab tulema "BUILD SUCCESS") (Dashboard/target kausta peab tekkima Dashboard.war)
