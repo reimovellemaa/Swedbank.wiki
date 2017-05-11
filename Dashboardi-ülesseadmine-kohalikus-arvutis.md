@@ -2,7 +2,7 @@
 ## Projekti seadistamine
 * Klooni giti repo https://github.com/reimovellemaa/Swedbank.git
 * Impordi projektid enda arvutisse
-* Paremklikk Dashboardil -> Team -> Build... [Goali reale kirjutada: clean install] -> Run (Konsooli peab tulema "BUILD SUCCESS") (Dashboard/target kausta peab tekkima _Dashboard.war_)
+* Paremklikk Dashboardil -> Run as -> Maven build... [Goali reale kirjutada: clean install] -> Run (Konsooli peab tulema "BUILD SUCCESS") (Dashboard/target kausta peab tekkima _Dashboard.war_)
 
 ## Serveri seadistamine
 * Vajuta Window -> Show/View -> Servers
