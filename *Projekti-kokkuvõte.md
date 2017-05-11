@@ -1,1 +1,1 @@
-Üldiselt projektist
+- Millises ulatuses said projekti eesmärgid täidetud, kas ja kuidas muutus esialgne skoop, kas tarkvara on juba kasutuses, kas seda plaanitakse edasi arendada jne.
