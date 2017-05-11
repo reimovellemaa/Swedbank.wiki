@@ -1,12 +1,6 @@
 Meeskonnaliikmed:
 
-Reimo Vellemaa
-Kristina Õim
-Ragnar Pääslane
-Lauri Roomere
-Andres Heiduk
-Erki Sidron
-Thomas Toodo
+Reimo Vellemaa, Kristina Õim, Ragnar Pääslane, Lauri Roomere, Andres Heiduk, Erki Sidron, Thomas Toodo, 
 
 Tarkvara üldine kirjeldus:
 
