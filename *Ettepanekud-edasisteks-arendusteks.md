@@ -1,0 +1,1 @@
+-Eesmärk on anda soovitused mis suunas süsteemi edasi arendada ja vajadusel välja tuua kohad, millele tuleks tähelepanu pöörata olemasoleval koodibaasil (ebaoptimaalsed päringud, teekide vahetamine, kiired häkid jne).
