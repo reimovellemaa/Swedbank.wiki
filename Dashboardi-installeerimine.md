@@ -18,5 +18,6 @@ Impordi andmed andmebaasi
 *Siin etapis muuta projekti, kui on soov muudatusi teha projektile.
 *Paremklikk Dashboard'il -> Run as -> Maven build... [Goali reale kirjutada: clean install] -> Run (Konsooli peab tulema "BUILD SUCCESS") (Dashboard/target kausta peab tekkima Dashboard.war)
 5) Logi FileZillaga serverisse ning liigu /opt/tomcat9/webapps kausta (siia jõudmiseks peavad olema root õigused) ning kopeeri siia eelnevas punktis tekkinud Dashboard.war fail
-6) Ava veebilehitsejaga http://www.SINUSERVER.ee:8080/Dashboard
-7) Õnnitle ennast, tegid kogu kadalipu läbi ja said oma serverisse töötava rakenduse.
+6) Kui pole eelnevalt käivitanud tomcati, siis nüüd on aeg seda teha: Putty terminalis kirjutada ./opt/tomcat9/bin/catalina.sh start
+7) Ava veebilehitsejaga http://www.SINUSERVER.ee:8080/Dashboard
+8) Õnnitle ennast, tegid kogu kadalipu läbi ja said oma serverisse töötava rakenduse, kui mitte, siis Google ja reimovellemaa@hotmail.com on sinu sõbrad.
