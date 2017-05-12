@@ -9,7 +9,8 @@ Installatsioonijuhend:
 
 1) Installi Java 8+: http://www.linuxtechi.com/install-apache-tomcat9-centos7-rhel7-ubuntu16-04/
 2) Installi ja seadista Tomcat 9+ soovitatavalt /opt/tomcat9 kausta ja anna tavakasutajale selle kausta kirjutusõigused, sest muidu ei saa hiljem .war faili kerge vaevaga sinna tõsta: http://www.linuxtechi.com/install-apache-tomcat9-centos7-rhel7-ubuntu16-04/
-3) Eeldus on, et andmed asuvad juba PostgreSQL andmebaasis, kuid siiski selgitus:
+3) Seadista ühendus andmebaasiga: Dashboard/Java resources/src/main/java/com.swed kaustas on DBConnection.java fail, kus on kõik parameetrid, millega luuakse ühendus andmebaasiga.
+Eeldus on, et andmed asuvad juba PostgreSQL andmebaasis, kuid siiski selgitus:
 Installi PostgreSQL 9.5.6+: https://tecadmin.net/install-postgresql-server-on-ubuntu/
 Impordi andmed andmebaasi
 4) Valmista projekt endal arvutis ette:
