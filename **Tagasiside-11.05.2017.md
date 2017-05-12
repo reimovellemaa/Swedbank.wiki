@@ -79,6 +79,6 @@ Other comments & reminders:
 *     Optimal: We should be able to drill down to validation rule level, validation rule nr + validation rule name  as extra fields in drill down
 *     Add period start date and period end date
 * Complete vs Incomplete ; Conform vs Non-conform; Accurate vs Inaccurate ; Consistent vs Inconistent, etc...
-*Small change overview: Make it Data Quality Overview iso Data quality overview
-*Overview: would be good to have it customized to specific users, that can be selected what service group > service shortname >validation always needs to be generated. So everyone has his customized overview.
+* Small change overview: Make it Data Quality Overview iso Data quality overview
+* Overview: would be good to have it customized to specific users, that can be selected what service group > service shortname >validation always needs to be generated. So everyone has his customized overview.
 * Start date/ end date --> some fixed date periods should be made selectable next to the customized dates, like last previous business day, last 7days, last 30 days, previous month.
