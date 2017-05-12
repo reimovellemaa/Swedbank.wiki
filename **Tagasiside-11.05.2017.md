@@ -14,17 +14,17 @@ In same fashion this application should be made for Service Group name, Service 
 Are the filters in the correct order?
  
 Placement filters left:
-Service Group name
-Service Short name
-Validation Short name
-Validation Rule
-Data Quality Metric --> Data Quality Dimension
-Metric Type
+* Service Group name
+* Service Short name
+* Validation Short name
+* Validation Rule
+* Data Quality Metric --> Data Quality Dimension
+* Metric Type
  
 Placement filters Right:
-Country
-Start date
-End date    
+* Country
+* Start date
+* End date    
  
 -Change the placement and rename Data Quality Metric in Data Quality Dimension.
 -Add Validation Rule and here list of validation rule names should be selectable.
