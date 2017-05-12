@@ -70,15 +70,15 @@ How accurate is the data to the source? --> This accuracy is the degree to which
  
 Other comments & reminders:
  
--        Error counts (DQ ERR) should be visualized over periods with line or bar charts!
--        KPI s can be visualized with donuts or for trends (over periods) with lines
--        In the drill down,
-o   write iso Measure result as count/ % just “measure (count)” and measure(%), it will bring length down.
-o   What is service nr?
-o   Drill down will only be till Service shortname level? What about lower levels (validation shortname > validation rule)?
-o   Optimal: We should be able to drill down to validation rule level, validation rule nr + validation rule name  as extra fields in drill down
-o   Add period start date and period end date
--        Complete vs Incomplete ; Conform vs Non-conform; Accurate vs Inaccurate ; Consistent vs Inconistent, etc...
--        Small change overview: Make it Data Quality Overview iso Data quality overview
--        Overview: would be good to have it customized to specific users, that can be selected what service group > service shortname >validation always needs to be generated. So everyone has his customized overview.
--        Start date/ end date --> some fixed date periods should be made selectable next to the customized dates, like last previous business day, last 7days, last 30 days, previous month.
+* Error counts (DQ ERR) should be visualized over periods with line or bar charts!
+* KPI s can be visualized with donuts or for trends (over periods) with lines
+* In the drill down,
+*     write iso Measure result as count/ % just “measure (count)” and measure(%), it will bring length down.
+*     What is service nr?
+*     Drill down will only be till Service shortname level? What about lower levels (validation shortname > validation rule)?
+*     Optimal: We should be able to drill down to validation rule level, validation rule nr + validation rule name  as extra fields in drill down
+*     Add period start date and period end date
+* Complete vs Incomplete ; Conform vs Non-conform; Accurate vs Inaccurate ; Consistent vs Inconistent, etc...
+*Small change overview: Make it Data Quality Overview iso Data quality overview
+*Overview: would be good to have it customized to specific users, that can be selected what service group > service shortname >validation always needs to be generated. So everyone has his customized overview.
+* Start date/ end date --> some fixed date periods should be made selectable next to the customized dates, like last previous business day, last 7days, last 30 days, previous month.
