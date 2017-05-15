@@ -1,11 +1,8 @@
-(feature list) ja peamise funktsionaalsuse kirjeldus
-
-Funktsionaalsusest. Kõik lahti seletatud. Nt kui chartile vajutamine avab täpsema vaate, siis see kirja panna.
-
 Põhiomadused:
+
 Rakendus võimaldab näha andmebaasis leiduvaid andmeid visuaalselt.
 Visuaalseks kujutamiseks on erinevad graafid: Bar, Bubble, Donut, Heat map, Line, Map
-Kasutaja saab filtreerida kuvatavaid andmeid oma soovide põhjal: Service shortname, Service group name, Data quality metric, Validation shortname, Country, Metric type, Start date, End date.
+Kasutaja saab filtreerida kuvatavaid andmeid oma soovide põhjal: Service group name, Service shortname, Validation shortname, Data quality dimension, Country, Metric type, Start date, End date.
 Kui kasutaja valitud filtrite põhjal ei leita andmebaasist andmeid, siis kuvatakse talle "No result". 
 
 Kasutajale genereeritakse soovitud filtrite alusel graafe. Graafil kirjeldatakse valitud kuupäevavahemik ning mõned olulisemad filtrid, mille põhjal graaf on koostatud. 
