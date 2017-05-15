@@ -1,6 +1,6 @@
 # Swedbank Data Quality Visualization
 
-### Meeskonna liikmed ja tööjaotus:
+### Meeskonnaliikmed ja tööjaotus:
 * Projektijuht - Reimo Vellemaa
 * UIX - Kristina Õim
 * Server/Repo - Ragnar Pääslane
